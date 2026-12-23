@@ -1,0 +1,8 @@
+# The repository ignores *.npz and *.npy everywhere; the decks need their data.
+!common_resources/data/*.npz
+!common_resources/data/*.npy
+.venv/
+__pycache__/
+prep/cache/
+prep/out/
+prep/.venv/

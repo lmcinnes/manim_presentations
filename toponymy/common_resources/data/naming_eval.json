@@ -1,0 +1,206 @@
+{
+ "chance": 0.25,
+ "layer": "finest",
+ "decoys": "random",
+ "results": {
+  "20ng": {
+   "topics": 198,
+   "Cohere command-a": {
+    "name": [
+     0.942,
+     0.914,
+     0.967
+    ],
+    "name+summary": [
+     0.955,
+     0.932,
+     0.975
+    ],
+    "exemplars": [
+     0.962,
+     0.939,
+     0.982
+    ]
+   },
+   "GPT-5.5": {
+    "name": [
+     0.987,
+     0.97,
+     1.0
+    ],
+    "name+summary": [
+     0.992,
+     0.98,
+     1.0
+    ],
+    "exemplars": [
+     0.997,
+     0.992,
+     1.0
+    ]
+   },
+   "Jev": {
+    "name": [
+     0.982,
+     0.965,
+     0.995
+    ],
+    "name+summary": [
+     0.987,
+     0.97,
+     1.0
+    ],
+    "exemplars": [
+     0.99,
+     0.977,
+     1.0
+    ]
+   }
+  },
+  "cloudtrail": {
+   "topics": 60,
+   "Cohere command-a": {
+    "name": [
+     0.758,
+     0.667,
+     0.842
+    ],
+    "name+summary": [
+     0.875,
+     0.808,
+     0.933
+    ],
+    "exemplars": [
+     0.95,
+     0.9,
+     0.992
+    ]
+   },
+   "GPT-5.5": {
+    "name": [
+     0.858,
+     0.775,
+     0.933
+    ],
+    "name+summary": [
+     0.9,
+     0.825,
+     0.958
+    ],
+    "exemplars": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "Jev": {
+    "name": [
+     0.8,
+     0.708,
+     0.883
+    ],
+    "name+summary": [
+     0.9,
+     0.825,
+     0.958
+    ],
+    "exemplars": [
+     0.983,
+     0.958,
+     1.0
+    ]
+   }
+  },
+  "honeypot": {
+   "topics": 77,
+   "Cohere command-a": {
+    "name": [
+     0.532,
+     0.448,
+     0.617
+    ],
+    "name+summary": [
+     0.565,
+     0.474,
+     0.65
+    ],
+    "exemplars": [
+     0.773,
+     0.701,
+     0.844
+    ]
+   },
+   "GPT-5.5": {
+    "name": [
+     0.656,
+     0.552,
+     0.753
+    ],
+    "name+summary": [
+     0.74,
+     0.649,
+     0.825
+    ],
+    "exemplars": [
+     0.968,
+     0.935,
+     0.994
+    ]
+   },
+   "Jev": {
+    "name": [
+     0.578,
+     0.487,
+     0.669
+    ],
+    "name+summary": [
+     0.61,
+     0.519,
+     0.701
+    ],
+    "exemplars": [
+     0.922,
+     0.877,
+     0.961
+    ]
+   }
+  }
+ },
+ "example": {
+  "name": "orbiting billboards and night sky concerns",
+  "summary": "This group of posts debates the idea of orbiting billboards, exploring their potential impact on the night sky, astronomy, and environmental ethics. Discussions range from technical feasibility and economic implications to concerns about light pollution and the commercialization of space.",
+  "exemplars": [
+   "Think for a moment about the technology required to do that. By the time they could make the Earth's sky look like Las Vegas, the people could afford to go backpacking on the Moon. Round trip costs for 500 kg to the Moon would be about the same as 5000 kg in\u2026",
+   "You should have heard Prof. McNally , from my days as an astronomy undergraduate, denouncing photon pollution. It was easy to imagine him taking practical steps to modify the sodium lamps on the street outside Mill Hill observatory with a 12-gauge shotgun\u2026",
+   ": >Why not build a inflatable space dock. : If you're doing large-scale satellite servicing, being able to do it in : a pressurized hangar makes considerable sense. The question is whether : anyone is going to be doing large-scale satellite servicing in the\u2026"
+  ],
+  "groups": [
+   [
+    "George. It's called a democracy. The majority rules. sorry. If ytou don't like it, I suggest you modify the constitution to include a constitutional right to Dark Skies. The theory of government here is that the majority rules, except in the nature of\u2026",
+    "I realy like this idea, it would be wonderfull to see such a big bright satelite on the night sky. I will even promise to try to buy whatever product it advertises to help this project. Please write to Space Marketing and encourage this project. I sadly\u2026",
+    ";From the article \"What's New\" Apr-16-93 in sci.physics.research: ; ;........ ;WHAT'S NEW (in my opinion), Friday, 16 April 1993 Washington, DC ; ;1. SPACE BILLBOARDS! IS THIS ONE THE \"SPINOFFS\" WE WERE PROMISED? ;What about light pollution in observations?\u2026"
+   ],
+   [
+    "OK..... thanks to all of you who responded to my post. here's the \"official\" response from orchid.. Orchid is aware of the problem, the new rev of the board (rev d) SHOULD (not would) take care of the problem. production was scheduled to start on april 15, I\u2026",
+    "I believe that any VL/EISA/ISA motherboard that uses the HINT chipset is limited to 24-bit EISA DMA (where 'real' EISA DMA is 32-bit). The HINT EISA DMA has the 16 mb ram addressing limitation of ISA. For this reason I would pass. I own one of these (HAWK\u2026",
+    "Has anyone had any problems with their Duo Dock not ejecting the Duo properly? When I first got it, the Duo would come out of the Dock a couple of inches when ejected, and I had to pull it the rest of the way. Nowadays (and I've had the system for 4 months),\u2026"
+   ],
+   [
+    "For those Leaf fans who are concerned, the following players are slated for return on Thursday's Winnipeg-Toronto game : Peter Zezel, John Cullen Mark Osborne and Dave Ellett are questionable to return on Thursday.",
+    "Finns had to do their best last night when they played against Norway in world champs. After two periods the score was still 0-0. This game was quite much similar to the first game Finland played (against France). The norwegian goalie was very good and a bit\u2026",
+    "Markus had a good season in MoDo in the Swedish elite league, scoring 22 goals, 17 assists, 39 points and 67 PIM in 39 games. As Daryl points out, Markus won't be joining the Pens for this year's playoffs, since the World Championships starts April 18th. But\u2026"
+   ],
+   [
+    "QUESTION: what's your experience with car wash wax? This is the liquid type of wax in bottles that you pour it in water, sponge it on you car, hose it off, and dry it with cloth. Many people have used it. It is very easy to work with and gives seeminly the\u2026",
+    "I heard the diesels are considered cleaner-burning than gas engines because the emit less of: Carbon Monoxide, Hydrocarbons, and Oxides of Nitrogen. (CO, HC, NOX). But they can put out a lot of particulate matter. I heard something about legislation being\u2026",
+    "A couple of other tips. 1) Make a habit of parking the bike so that instruments are facing away from the sun. 2) Meguiar's Mirror Glaze Plastic Polish & Plastic Cleaner. (Cue canned product plug #2543): What you want are Meguiar's Mirror Glaze Plastic Polish\u2026"
+   ]
+  ],
+  "answer": 0,
+  "choices": {
+   "name": 0,
+   "name+summary": 0,
+   "exemplars": 0
+  }
+ }
+}
