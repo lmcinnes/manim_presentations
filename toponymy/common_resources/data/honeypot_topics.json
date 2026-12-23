@@ -1,0 +1,3044 @@
+{
+ "meta": {
+  "n_docs": 20000,
+  "n_layers": 3,
+  "layer_sizes": [
+   77,
+   21,
+   5
+  ],
+  "objects": "SSH honeypot sessions, random names, addresses and numbers blanked",
+  "corpus": "CyberLab honeynet (Sedlar et al. 2020, CC BY 4.0), as packaged by LogPrecis",
+  "llm": "command-a-03-2025",
+  "date": "2026-10-28",
+  "naming_instructions": "Write every topic name as plain English words separated by single spaces: no underscores, no camelCase and no words run together. Keep names to at most six words and never leave a name empty. When the sessions share a distinctive credential pattern, username, file path or download source, include it in the name (for example a password shaped like p@<R>, or a dictionary password). When renaming similar topics, use these details to tell them apart."
+ },
+ "nodes": [
+  {
+   "layer": 0,
+   "cluster": 0,
+   "name": "SSH backdoor persistence via key injection",
+   "summary": "This group of sessions involves post-exploitation activities aimed at establishing persistence through password manipulation, SSH key injection, and cleanup operations, with a focus on automated scripting and system reconnaissance.",
+   "size": 55,
+   "exemplar_indices": [
+    19722,
+    15815,
+    11320,
+    5589,
+    14427,
+    6010,
+    1545,
+    11566
+   ],
+   "parent": [
+    3,
+    0
+   ],
+   "tactics": {
+    "Defense Evasion+Discovery+Execution+Persistence": 0.636,
+    "Harmless": 0.182,
+    "Defense Evasion+Discovery+Execution": 0.145
+   },
+   "kinds": {
+    "big bot (100+)": 0.636,
+    "small bot (2-99)": 0.273,
+    "one-off": 0.091
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 1,
+   "name": "CPU info gathering with root password reset via chpasswd",
+   "summary": "This group of sessions focuses on system reconnaissance and root password modification using `chpasswd`, with consistent commands to gather CPU, memory, and system architecture details.",
+   "size": 94,
+   "exemplar_indices": [
+    13373,
+    11630,
+    6644,
+    2916,
+    218,
+    18212,
+    8901,
+    8028
+   ],
+   "parent": [
+    1,
+    1
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.968,
+    "Discovery": 0.032
+   },
+   "kinds": {
+    "one-off": 0.681,
+    "big bot (100+)": 0.223,
+    "small bot (2-99)": 0.096
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 2,
+   "name": "Threatstack cloudsecops payload with root password reset",
+   "summary": "This group of sessions involves post-exploitation activities, including system reconnaissance, root password changes, and file manipulation, centered around a decoded payload in `/var/tmp/.threatstackcloudsecops`.",
+   "size": 57,
+   "exemplar_indices": [
+    58,
+    4520,
+    856,
+    9544,
+    19779,
+    12644
+   ],
+   "parent": [
+    3,
+    0
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 1.0
+   },
+   "kinds": {
+    "big bot (100+)": 0.912,
+    "one-off": 0.088
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 3,
+   "name": "Remote script download and execution",
+   "summary": "This group of SSH honeypot sessions involves attackers downloading and executing malicious scripts from remote servers using tools like wget, curl, and tftp. The scripts are typically saved to temporary directories, executed, and then deleted to avoid detection. The attackers employ multiple methods to ensure script execution and take steps to cover their tracks.",
+   "size": 75,
+   "exemplar_indices": [
+    761,
+    14837,
+    9990,
+    19401,
+    2040,
+    12718,
+    14335,
+    10080
+   ],
+   "parent": [
+    1,
+    1
+   ],
+   "tactics": {
+    "Execution": 0.613,
+    "Defense Evasion+Execution": 0.2,
+    "Defense Evasion+Discovery+Execution": 0.053
+   },
+   "kinds": {
+    "small bot (2-99)": 0.427,
+    "big bot (100+)": 0.293,
+    "one-off": 0.28
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 4,
+   "name": "BusyBox Reconnaissance and File Manipulation in dev shm",
+   "summary": "The attacker uses BusyBox and shell scripting to explore the file system, download tools, and manipulate files in /dev/shm, ending with cleanup.",
+   "size": 1474,
+   "exemplar_indices": [
+    19827
+   ],
+   "parent": [
+    1,
+    1
+   ],
+   "tactics": {
+    "Defense Evasion+Discovery": 0.99,
+    "Discovery": 0.007,
+    "Execution": 0.002
+   },
+   "kinds": {
+    "big bot (100+)": 0.995,
+    "small bot (2-99)": 0.003,
+    "one-off": 0.002
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 5,
+   "name": "Root password change with CPU info gathering and temp file manipulation",
+   "summary": "This group of sessions involves system reconnaissance, root password changes, and file manipulation in temporary directories, with a focus on gathering system details and establishing persistence using scripted commands.",
+   "size": 60,
+   "exemplar_indices": [
+    10695,
+    3372,
+    7070,
+    260,
+    4649,
+    14889,
+    17061,
+    16326
+   ],
+   "parent": [
+    3,
+    0
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 1.0
+   },
+   "kinds": {
+    "small bot (2-99)": 0.633,
+    "one-off": 0.367
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 6,
+   "name": "Root password change with temporary file manipulation using tiradentes and up.txt",
+   "summary": "The sessions involve system reconnaissance, root password changes, file manipulation in temporary directories, and attempts to decode and execute commands, suggesting an automated attack script.",
+   "size": 54,
+   "exemplar_indices": [
+    18871,
+    9936,
+    1334,
+    5477,
+    5600,
+    12119,
+    15383,
+    5069
+   ],
+   "parent": [
+    3,
+    0
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 1.0
+   },
+   "kinds": {
+    "small bot (2-99)": 0.63,
+    "one-off": 0.37
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 7,
+   "name": "Root password echo commands with tmp file creation",
+   "summary": "",
+   "size": 75,
+   "exemplar_indices": [
+    2449,
+    2260,
+    2893,
+    583,
+    6811,
+    7907,
+    18248,
+    3116
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 1.0
+   },
+   "kinds": {
+    "small bot (2-99)": 0.493,
+    "one-off": 0.32,
+    "big bot (100+)": 0.187
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 8,
+   "name": "Admin Dmin Password Manipulation System Probing",
+   "summary": "This group of sessions involves system reconnaissance, password manipulation, and file handling, with a focus on gathering system information and attempting to change credentials using variations of 'admin' or 'dmin' usernames.",
+   "size": 56,
+   "exemplar_indices": [
+    7332,
+    13806,
+    978,
+    6787,
+    18581,
+    18417,
+    13263,
+    2196
+   ],
+   "parent": [
+    1,
+    2
+   ],
+   "tactics": {
+    "Discovery+Persistence": 1.0
+   },
+   "kinds": {
+    "small bot (2-99)": 0.875,
+    "big bot (100+)": 0.071,
+    "one-off": 0.054
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 9,
+   "name": "password pattern p@r post exploitation reconnaissance",
+   "summary": "This group of SSH honeypot sessions focuses on system reconnaissance, password modification using a specific pattern (`P@<R>!`), and file manipulation, indicative of post-exploitation activities.",
+   "size": 54,
+   "exemplar_indices": [
+    97,
+    863,
+    5331,
+    16885
+   ],
+   "parent": [
+    1,
+    2
+   ],
+   "tactics": {
+    "Discovery+Persistence": 1.0
+   },
+   "kinds": {
+    "big bot (100+)": 0.907,
+    "small bot (2-99)": 0.056,
+    "one-off": 0.037
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 10,
+   "name": "P@ password brute force system reconnaissance",
+   "summary": "This group of SSH honeypot sessions involves repetitive system reconnaissance and password manipulation attempts using variations of 'P@<R>' and 'admin P@<R>' passwords. The attacker focuses on gathering system information and modifying password files, indicating an automated or scripted brute-force attack targeting weak credentials.",
+   "size": 127,
+   "exemplar_indices": [
+    272,
+    602,
+    691,
+    937,
+    1150,
+    965,
+    1579,
+    1557
+   ],
+   "parent": [
+    1,
+    2
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.984,
+    "Discovery": 0.016
+   },
+   "kinds": {
+    "big bot (100+)": 0.78,
+    "small bot (2-99)": 0.165,
+    "one-off": 0.055
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 11,
+   "name": "System info gathering and root password echo with tmp file",
+   "summary": "",
+   "size": 56,
+   "exemplar_indices": [
+    4138,
+    3271,
+    18244,
+    2383,
+    7304,
+    5787,
+    10361,
+    8866
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.661,
+    "Discovery+Execution+Persistence": 0.321,
+    "Defense Evasion+Discovery+Persistence": 0.018
+   },
+   "kinds": {
+    "big bot (100+)": 0.536,
+    "small bot (2-99)": 0.429,
+    "one-off": 0.036
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 12,
+   "name": "Password attempts with w0rd variations and admin echo",
+   "summary": "",
+   "size": 122,
+   "exemplar_indices": [
+    19733,
+    194,
+    4277,
+    796,
+    11003,
+    12088,
+    11866,
+    3951
+   ],
+   "parent": [
+    1,
+    3
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.623,
+    "Discovery+Execution+Persistence": 0.352,
+    "Discovery": 0.008
+   },
+   "kinds": {
+    "small bot (2-99)": 0.484,
+    "big bot (100+)": 0.41,
+    "one-off": 0.107
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 13,
+   "name": "root p@random password manipulation and system probing",
+   "summary": "This group of sessions involves system reconnaissance, root password changes using a `P@<R>` pattern, and file manipulation in `/tmp` and `/var/tmp`, with attempts to decode and execute commands.",
+   "size": 106,
+   "exemplar_indices": [
+    75,
+    15091,
+    13103,
+    15981,
+    4418,
+    6523,
+    3977,
+    10516
+   ],
+   "parent": [
+    1,
+    3
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 1.0
+   },
+   "kinds": {
+    "small bot (2-99)": 0.425,
+    "big bot (100+)": 0.377,
+    "one-off": 0.198
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 14,
+   "name": "Root password echo with dm1n and abc variations",
+   "summary": "",
+   "size": 107,
+   "exemplar_indices": [
+    1001,
+    18867,
+    14059,
+    7917,
+    15339,
+    19144,
+    5921,
+    989
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 0.71,
+    "Discovery+Persistence": 0.29
+   },
+   "kinds": {
+    "small bot (2-99)": 0.561,
+    "big bot (100+)": 0.252,
+    "one-off": 0.187
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 15,
+   "name": "Root password echo with hummer and hawkeye variations",
+   "summary": "",
+   "size": 68,
+   "exemplar_indices": [
+    13402,
+    527,
+    4679,
+    9506,
+    12306,
+    16285,
+    7114,
+    15132
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 0.985,
+    "Discovery": 0.015
+   },
+   "kinds": {
+    "small bot (2-99)": 0.603,
+    "one-off": 0.397
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 16,
+   "name": "root credential testing and system exploration",
+   "summary": "This group of sessions involves system reconnaissance, root password manipulation, and temporary file handling, with a focus on storing credentials in `/tmp/up.txt` and executing decoded commands after a delay.",
+   "size": 53,
+   "exemplar_indices": [
+    9350,
+    7177,
+    17037,
+    12256,
+    15330,
+    10142,
+    18829,
+    8759
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 0.981,
+    "Discovery+Persistence": 0.019
+   },
+   "kinds": {
+    "small bot (2-99)": 0.547,
+    "one-off": 0.453
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 17,
+   "name": "SSH backdoor via authorized keys mdrfckr",
+   "summary": "This group of sessions focuses on establishing persistent SSH access by modifying the root password, adding a specific SSH public key to the authorized_keys file, and setting restrictive permissions on the .ssh directory. The sessions also include system reconnaissance commands and cleanup activities.",
+   "size": 171,
+   "exemplar_indices": [
+    16443,
+    13843,
+    15399,
+    1499,
+    17596,
+    1242,
+    8212,
+    14627
+   ],
+   "parent": [
+    1,
+    0
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 1.0
+   },
+   "kinds": {
+    "one-off": 0.807,
+    "small bot (2-99)": 0.193
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 18,
+   "name": "SSH backdoor via authorized keys and system reconnaissance",
+   "summary": "This group of SSH honeypot sessions involves post-exploitation activities, including system reconnaissance, SSH key manipulation for backdoor access, and file cleanup, with a focus on persistence and stealth.",
+   "size": 124,
+   "exemplar_indices": [
+    40
+   ],
+   "parent": [
+    1,
+    0
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 1.0
+   },
+   "kinds": {
+    "big bot (100+)": 0.976,
+    "one-off": 0.024
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 19,
+   "name": "System Reconnaissance with Mimapass and Temporary File Manipulation",
+   "summary": "The sessions involve system reconnaissance, password changes, file manipulation in temporary directories, and structured cleanup, culminating in decoded command execution.",
+   "size": 52,
+   "exemplar_indices": [
+    266,
+    6231,
+    14353,
+    3598,
+    6971,
+    10847,
+    4687,
+    2758
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 0.962,
+    "Discovery+Persistence": 0.019,
+    "Defense Evasion+Discovery": 0.019
+   },
+   "kinds": {
+    "big bot (100+)": 0.635,
+    "one-off": 0.192,
+    "small bot (2-99)": 0.173
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 20,
+   "name": "System Reconnaissance with QAZ Password Pattern",
+   "summary": "These sessions involve system reconnaissance and password modification attempts using a scripted approach, with attackers gathering system information and trying to change passwords using variations of `!QAZ@<R>`-like patterns, while also manipulating temporary files.",
+   "size": 110,
+   "exemplar_indices": [
+    17760,
+    22,
+    1064,
+    2807,
+    12513,
+    1390,
+    14548,
+    6451
+   ],
+   "parent": [
+    1,
+    4
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.982,
+    "Discovery+Execution+Persistence": 0.009,
+    "Discovery": 0.009
+   },
+   "kinds": {
+    "small bot (2-99)": 0.582,
+    "big bot (100+)": 0.291,
+    "one-off": 0.127
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 21,
+   "name": "Automated 1qaz wsx password reconnaissance",
+   "summary": "This group involves automated system reconnaissance and password modification attempts using variations of the '1qaz@wsx' password pattern, with consistent commands for gathering system information and manipulating temporary files.",
+   "size": 141,
+   "exemplar_indices": [
+    5861,
+    7933,
+    3848,
+    4723,
+    9086,
+    13667,
+    10971,
+    15453
+   ],
+   "parent": [
+    1,
+    4
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.787,
+    "Discovery+Execution+Persistence": 0.199,
+    "Discovery": 0.014
+   },
+   "kinds": {
+    "small bot (2-99)": 0.511,
+    "big bot (100+)": 0.333,
+    "one-off": 0.156
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 22,
+   "name": "root password up txt manipulation",
+   "summary": "This group of SSH honeypot sessions involves system reconnaissance, root password changes, and manipulation of files in `/var/tmp`. A distinctive pattern is the use of `echo` to write root passwords to `/tmp/up.txt`, followed by attempts to decode and execute commands.",
+   "size": 66,
+   "exemplar_indices": [
+    19954,
+    16882,
+    1124,
+    9656,
+    15479,
+    4195,
+    8947,
+    14245
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 0.97,
+    "Discovery+Persistence": 0.03
+   },
+   "kinds": {
+    "small bot (2-99)": 0.667,
+    "one-off": 0.333
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 23,
+   "name": "root password pattern qaz wsxs tmp up txt",
+   "summary": "This group of sessions involves system reconnaissance, root password changes with distinctive patterns, and file manipulation in temporary directories, indicating preparatory actions for further exploitation.",
+   "size": 118,
+   "exemplar_indices": [
+    12237,
+    48,
+    15452,
+    14734,
+    873,
+    9980,
+    11273,
+    7884
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 0.949,
+    "Discovery+Persistence": 0.051
+   },
+   "kinds": {
+    "small bot (2-99)": 0.458,
+    "one-off": 0.28,
+    "big bot (100+)": 0.263
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 24,
+   "name": "Weak password setting and system profiling",
+   "summary": "This group of sessions involves system reconnaissance, password manipulation using weak or dictionary-based credentials, and file manipulation in temporary directories, indicating an attacker attempting to gain persistent access.",
+   "size": 72,
+   "exemplar_indices": [
+    7960,
+    6325,
+    13055,
+    18103,
+    16575,
+    14912,
+    18542,
+    533
+   ],
+   "parent": [
+    3,
+    0
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.972,
+    "Discovery": 0.028
+   },
+   "kinds": {
+    "big bot (100+)": 0.472,
+    "small bot (2-99)": 0.306,
+    "one-off": 0.222
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 25,
+   "name": "Root password echo with smurfy and shootershooter variations",
+   "summary": "",
+   "size": 60,
+   "exemplar_indices": [
+    14919,
+    18011,
+    17139,
+    8557,
+    13621,
+    16480,
+    17951,
+    10555
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 0.983,
+    "Discovery+Persistence": 0.017
+   },
+   "kinds": {
+    "small bot (2-99)": 0.633,
+    "one-off": 0.367
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 26,
+   "name": "automated root credential manipulation with tmp cleanup",
+   "summary": "This group of sessions involves system reconnaissance, root password changes, and file manipulation in temporary directories, with a focus on creating files like `/tmp/up.txt` containing `root <R>` and cleaning up traces in `/var/tmp/dota*`. The use of automated commands and encoded scripts suggests a scripted attack framework.",
+   "size": 87,
+   "exemplar_indices": [
+    654,
+    11182,
+    19035,
+    18368,
+    14879,
+    15021,
+    11847,
+    17065
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 0.977,
+    "Execution": 0.011,
+    "Discovery+Persistence": 0.011
+   },
+   "kinds": {
+    "small bot (2-99)": 0.563,
+    "one-off": 0.437
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 27,
+   "name": "root credential manipulation with tmp file storage",
+   "summary": "The sessions involve system reconnaissance and credential manipulation, with a focus on CPU and memory details, and the creation of temporary files containing modified root credentials.",
+   "size": 134,
+   "exemplar_indices": [
+    18649,
+    12907,
+    15968,
+    835,
+    10670,
+    12875,
+    12844,
+    6630
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 0.978,
+    "Discovery+Persistence": 0.022
+   },
+   "kinds": {
+    "small bot (2-99)": 0.716,
+    "one-off": 0.284
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 28,
+   "name": "automated root password reset and recon",
+   "summary": "This group of sessions involves system reconnaissance, password changes for root or random users using dictionary passwords, and file manipulation in temporary directories, suggesting an automated attack aimed at persistence and exploration.",
+   "size": 95,
+   "exemplar_indices": [
+    11424,
+    13690,
+    18062,
+    7097,
+    9856,
+    18698,
+    1514,
+    10571
+   ],
+   "parent": [
+    1,
+    6
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.979,
+    "Discovery+Execution": 0.011,
+    "Discovery+Execution+Persistence": 0.011
+   },
+   "kinds": {
+    "one-off": 0.526,
+    "big bot (100+)": 0.432,
+    "small bot (2-99)": 0.042
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 29,
+   "name": "Password attempts with qwerty and admin variations",
+   "summary": "",
+   "size": 91,
+   "exemplar_indices": [
+    2942,
+    17353,
+    14364,
+    18333,
+    6099,
+    3446,
+    8218,
+    12200
+   ],
+   "parent": [
+    1,
+    6
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.967,
+    "Discovery+Execution+Persistence": 0.011,
+    "Discovery": 0.011
+   },
+   "kinds": {
+    "one-off": 0.703,
+    "small bot (2-99)": 0.165,
+    "big bot (100+)": 0.132
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 30,
+   "name": "Automated root password change with tmp file manipulation using random names",
+   "summary": "This group of SSH honeypot sessions involves automated system reconnaissance, root password changes, file manipulation in temporary directories, and attempts to maintain persistence using encoded commands. The attackers create files with a distinctive pattern (`root <username>`) in `/tmp/up.txt`, suggesting a focused effort to establish control or exfiltrate data.",
+   "size": 53,
+   "exemplar_indices": [
+    17237,
+    13929,
+    14494,
+    12926,
+    19215,
+    2108,
+    19293,
+    14802
+   ],
+   "parent": [
+    1,
+    5
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 0.887,
+    "Discovery+Persistence": 0.075,
+    "Discovery+Harmless+Persistence": 0.038
+   },
+   "kinds": {
+    "small bot (2-99)": 0.566,
+    "one-off": 0.434
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 31,
+   "name": "Root password echo with starcartof and suifeng variations",
+   "summary": "",
+   "size": 70,
+   "exemplar_indices": [
+    13006,
+    11963,
+    19960,
+    16444,
+    2174,
+    12717,
+    6654,
+    18650
+   ],
+   "parent": [
+    1,
+    5
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 1.0
+   },
+   "kinds": {
+    "small bot (2-99)": 0.571,
+    "one-off": 0.429
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 32,
+   "name": "Admin Credential Manipulation System Reconnaissance",
+   "summary": "This group of sessions focuses on system reconnaissance and credential manipulation, primarily targeting the 'admin' user. The attacker uses automated commands to gather system information, test file permissions, and attempt password changes, suggesting a scripted attack aimed at exploiting weak credentials or misconfigurations.",
+   "size": 122,
+   "exemplar_indices": [
+    3,
+    99,
+    233,
+    942,
+    1327,
+    1651,
+    1048,
+    4059
+   ],
+   "parent": [
+    1,
+    7
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.984,
+    "Discovery+Execution+Persistence": 0.008,
+    "Discovery": 0.008
+   },
+   "kinds": {
+    "big bot (100+)": 0.516,
+    "one-off": 0.311,
+    "small bot (2-99)": 0.172
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 33,
+   "name": "System Reconnaissance with Dictionary Passwords and Admin User",
+   "summary": "This group of sessions focuses on system reconnaissance and password manipulation, with attackers attempting to change passwords for various usernames and establish persistence through file modifications in temporary directories.",
+   "size": 124,
+   "exemplar_indices": [
+    1411,
+    15947,
+    7677,
+    16196,
+    5878,
+    11099,
+    9168,
+    8601
+   ],
+   "parent": [
+    2,
+    2
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.944,
+    "Discovery+Harmless+Persistence": 0.04,
+    "Discovery": 0.008
+   },
+   "kinds": {
+    "small bot (2-99)": 0.903,
+    "one-off": 0.097
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 34,
+   "name": "system recon and password manipulation with admin prefixed passwords",
+   "summary": "This group of sessions involves system reconnaissance, password manipulation using `echo` and `passwd` with dictionary-based passwords, and file operations in `/tmp` and `/var/tmp`. The attacker gathers system details, attempts password changes, and creates temporary files, indicating a focus on persistence and information gathering.",
+   "size": 52,
+   "exemplar_indices": [
+    10167,
+    9335,
+    11869,
+    16741,
+    8931,
+    11815,
+    13752,
+    7138
+   ],
+   "parent": [
+    1,
+    7
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.981,
+    "Discovery+Harmless+Persistence": 0.019
+   },
+   "kinds": {
+    "small bot (2-99)": 0.5,
+    "big bot (100+)": 0.385,
+    "one-off": 0.115
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 35,
+   "name": "Admin Password Manipulation System Reconnaissance",
+   "summary": "This group of sessions involves system reconnaissance and credential manipulation, with repeated attempts to change passwords using variations of 'admin' and temporary file creation, followed by cleanup.",
+   "size": 147,
+   "exemplar_indices": [
+    4996,
+    17079,
+    4166,
+    885,
+    16545,
+    15079,
+    13888,
+    15589
+   ],
+   "parent": [
+    1,
+    7
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.973,
+    "Discovery+Harmless+Persistence": 0.014,
+    "Defense Evasion+Execution": 0.007
+   },
+   "kinds": {
+    "small bot (2-99)": 0.707,
+    "big bot (100+)": 0.211,
+    "one-off": 0.082
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 36,
+   "name": "Root password reset with temporary file manipulation using Quixote and up.txt",
+   "summary": "This group involves system reconnaissance, root password changes with varied patterns, and file manipulation in temporary directories, indicating a scripted attack with customization.",
+   "size": 51,
+   "exemplar_indices": [
+    7004,
+    10365,
+    7182,
+    16627,
+    15832,
+    12044,
+    19064,
+    11705
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 0.784,
+    "Discovery+Persistence": 0.216
+   },
+   "kinds": {
+    "small bot (2-99)": 0.824,
+    "one-off": 0.176
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 37,
+   "name": "root password brute force with dictionary credentials",
+   "summary": "The sessions involve system reconnaissance, root password changes with dictionary-based credentials, and file manipulation in temporary directories, suggesting an automated brute-force attack.",
+   "size": 71,
+   "exemplar_indices": [
+    16932,
+    4623,
+    3088,
+    10560,
+    63,
+    2212,
+    4258,
+    812
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 0.901,
+    "Discovery+Persistence": 0.099
+   },
+   "kinds": {
+    "big bot (100+)": 0.493,
+    "small bot (2-99)": 0.282,
+    "one-off": 0.225
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 38,
+   "name": "System Reconnaissance with Randomized Credential Manipulation",
+   "summary": "These sessions involve system reconnaissance, credential manipulation, and temporary file management, with a focus on gathering system information and changing passwords using a consistent pattern.",
+   "size": 66,
+   "exemplar_indices": [
+    16779,
+    3359,
+    10448,
+    9494,
+    19290,
+    19962,
+    13464,
+    6957
+   ],
+   "parent": [
+    1,
+    8
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.955,
+    "Discovery+Execution+Persistence": 0.03,
+    "Discovery+Harmless+Persistence": 0.015
+   },
+   "kinds": {
+    "one-off": 0.591,
+    "big bot (100+)": 0.273,
+    "small bot (2-99)": 0.136
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 39,
+   "name": "password reset and system reconnaissance with p@ pattern",
+   "summary": "This group of sessions focuses on system reconnaissance, credential manipulation, and persistence. The attacker probes CPU details, changes passwords using a distinctive pattern (`p@<R>`), and creates/deletes temporary files. Commands gather system information, modify credentials, and clean up traces, indicating a methodical approach to gaining and maintaining access.",
+   "size": 157,
+   "exemplar_indices": [
+    2757,
+    682,
+    1073,
+    1422,
+    1347,
+    1296,
+    2575,
+    2225
+   ],
+   "parent": [
+    1,
+    8
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.994,
+    "Discovery+Execution+Persistence": 0.006
+   },
+   "kinds": {
+    "big bot (100+)": 0.573,
+    "one-off": 0.389,
+    "small bot (2-99)": 0.038
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 40,
+   "name": "Randomized Password Attempts with System Info Gathering",
+   "summary": "This group of SSH honeypot sessions involves system reconnaissance and credential manipulation, with attackers gathering system information, changing passwords using a specific pattern, and creating temporary files. The sessions are highly consistent, indicating an automated or scripted attack focused on compromising accounts and collecting system details.",
+   "size": 63,
+   "exemplar_indices": [
+    9536,
+    1368,
+    4713,
+    1492,
+    14959,
+    2310,
+    15921,
+    7283
+   ],
+   "parent": [
+    1,
+    8
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.937,
+    "Discovery+Execution+Persistence": 0.048,
+    "Discovery+Harmless+Persistence": 0.016
+   },
+   "kinds": {
+    "one-off": 0.952,
+    "small bot (2-99)": 0.048
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 41,
+   "name": "admin nimda credential manipulation and system reconnaissance",
+   "summary": "This group of sessions involves system reconnaissance and credential manipulation, focusing on changing passwords using variations of 'admin' and 'nimda', alongside gathering system details like CPU and memory information.",
+   "size": 64,
+   "exemplar_indices": [
+    837,
+    15687,
+    12421,
+    15828,
+    391,
+    12691,
+    10899,
+    3224
+   ],
+   "parent": [
+    3,
+    0
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.984,
+    "Discovery+Execution": 0.016
+   },
+   "kinds": {
+    "big bot (100+)": 0.641,
+    "small bot (2-99)": 0.281,
+    "one-off": 0.078
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 42,
+   "name": "root password planting in tmp files",
+   "summary": "The sessions involve system reconnaissance, root password changes, and credential planting in temporary files, with a focus on persistence and evasion.",
+   "size": 81,
+   "exemplar_indices": [
+    16460,
+    13857,
+    4765,
+    19352,
+    12592,
+    1556,
+    18672,
+    10401
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 1.0
+   },
+   "kinds": {
+    "small bot (2-99)": 0.704,
+    "one-off": 0.296
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 43,
+   "name": "Automated Credential Testing with System Reconnaissance Patterns",
+   "summary": "This group of sessions focuses on system reconnaissance and credential manipulation, with attackers gathering system information, testing passwords, and creating temporary files. The consistent use of password change attempts and system monitoring commands indicates an automated or scripted approach to establish persistence or test credentials.",
+   "size": 2169,
+   "exemplar_indices": [
+    18836,
+    2618,
+    16333,
+    15137,
+    11557,
+    14831,
+    2472,
+    17346
+   ],
+   "parent": [
+    1,
+    9
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.973,
+    "Discovery+Harmless+Persistence": 0.014,
+    "Discovery+Execution+Persistence": 0.012
+   },
+   "kinds": {
+    "small bot (2-99)": 1.0
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 44,
+   "name": "System Reconnaissance with Weak Password Attempts",
+   "summary": "This group of SSH honeypot sessions involves system reconnaissance and credential manipulation using weak or dictionary-based passwords, with a focus on gathering system information and modifying files in temporary directories.",
+   "size": 76,
+   "exemplar_indices": [
+    922,
+    3594,
+    3785,
+    13005,
+    4304,
+    13515,
+    1538,
+    15344
+   ],
+   "parent": [
+    3,
+    0
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.645,
+    "Discovery": 0.355
+   },
+   "kinds": {
+    "big bot (100+)": 0.553,
+    "small bot (2-99)": 0.382,
+    "one-off": 0.066
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 45,
+   "name": "Automated Password Modification with Admin User and Temporary Files",
+   "summary": "This group of SSH honeypot sessions involves system reconnaissance, password modification attempts, and file manipulation, likely using an automated script or toolkit to gather information and establish persistence.",
+   "size": 83,
+   "exemplar_indices": [
+    2005,
+    17703,
+    6005,
+    3938,
+    17821,
+    13431,
+    4373,
+    15394
+   ],
+   "parent": [
+    2,
+    2
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.94,
+    "Discovery+Harmless+Persistence": 0.036,
+    "Discovery+Execution+Persistence": 0.012
+   },
+   "kinds": {
+    "small bot (2-99)": 0.928,
+    "one-off": 0.072
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 46,
+   "name": "automated system profiling with secret admin credentials",
+   "summary": "This group of sessions involves system reconnaissance, credential manipulation using 'secret' and 'admin' strings, and temporary file operations, suggesting an automated attack script aimed at profiling and persistence.",
+   "size": 80,
+   "exemplar_indices": [
+    11605,
+    6429,
+    12854,
+    7463,
+    12294,
+    14197,
+    19626,
+    3798
+   ],
+   "parent": [
+    3,
+    0
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.975,
+    "Discovery": 0.012,
+    "Discovery+Harmless+Persistence": 0.012
+   },
+   "kinds": {
+    "one-off": 0.725,
+    "big bot (100+)": 0.238,
+    "small bot (2-99)": 0.038
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 47,
+   "name": "admin persistence via tmp up txt",
+   "summary": "This group of sessions focuses on system reconnaissance and persistence. Attackers gather CPU, memory, and system details, culminating in writing 'admin <random_word>' to /tmp/up.txt and cleaning up /var/tmp/dota* files.",
+   "size": 120,
+   "exemplar_indices": [
+    17245,
+    13163,
+    18509,
+    6670,
+    13822,
+    13716,
+    9023,
+    10964
+   ],
+   "parent": [
+    3,
+    0
+   ],
+   "tactics": {
+    "Discovery": 0.442,
+    "Discovery+Persistence": 0.408,
+    "Defense Evasion+Discovery": 0.142
+   },
+   "kinds": {
+    "one-off": 0.592,
+    "small bot (2-99)": 0.208,
+    "big bot (100+)": 0.2
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 48,
+   "name": "password reset and system reconnaissance script",
+   "summary": "This group of sessions involves system reconnaissance and credential manipulation, with attackers changing passwords for various usernames and gathering system information using commands like `cat /proc/cpuinfo` and `free -m`. The pattern includes creating files in `/tmp/` and removing files in `/var/tmp/`, suggesting an automated script for persistence.",
+   "size": 57,
+   "exemplar_indices": [
+    202,
+    9759,
+    16289,
+    16768,
+    13051,
+    16192,
+    5678,
+    15771
+   ],
+   "parent": [
+    1,
+    11
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.982,
+    "Discovery+Execution+Persistence": 0.018
+   },
+   "kinds": {
+    "small bot (2-99)": 0.737,
+    "big bot (100+)": 0.263
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 49,
+   "name": "Automated Password Manipulation with Random Passwords and Admin User",
+   "summary": "This group of SSH honeypot sessions involves automated system reconnaissance and credential manipulation, with repeated attempts to modify the password file using hardcoded passwords and dictionary-based attacks. The attacker probes system details, creates temporary files, and employs scripts to maintain persistence.",
+   "size": 1794,
+   "exemplar_indices": [
+    300,
+    13168,
+    13258,
+    13257,
+    13255,
+    13254,
+    13627,
+    13233
+   ],
+   "parent": [
+    1,
+    12
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.996,
+    "Discovery+Execution+Persistence": 0.002,
+    "Discovery+Harmless+Persistence": 0.002
+   },
+   "kinds": {
+    "big bot (100+)": 0.967,
+    "small bot (2-99)": 0.033
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 50,
+   "name": "Dictionary Password Brute Force with System Reconnaissance",
+   "summary": "This group of sessions involves system reconnaissance, password manipulation using dictionary words, and temporary file creation, likely part of an automated brute-force attack.",
+   "size": 179,
+   "exemplar_indices": [
+    5068,
+    4778,
+    4179,
+    8993,
+    19752,
+    5899,
+    9998,
+    14928
+   ],
+   "parent": [
+    1,
+    13
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.978,
+    "Discovery+Execution+Persistence": 0.022
+   },
+   "kinds": {
+    "small bot (2-99)": 1.0
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 51,
+   "name": "Root password change with tmp file manipulation and dictionary passwords",
+   "summary": "This group of sessions involves system reconnaissance, root password changes, and file manipulation in the `/var/tmp/` directory, with a focus on specific credential patterns and cleanup attempts.",
+   "size": 101,
+   "exemplar_indices": [
+    12609,
+    17919,
+    10121,
+    14541,
+    10452,
+    12135,
+    3553,
+    1043
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 0.98,
+    "Discovery+Persistence": 0.01,
+    "Defense Evasion+Discovery": 0.01
+   },
+   "kinds": {
+    "small bot (2-99)": 0.634,
+    "one-off": 0.366
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 52,
+   "name": "Password attempts with various personal names",
+   "summary": "",
+   "size": 65,
+   "exemplar_indices": [
+    8107,
+    9663,
+    8774,
+    11935,
+    3219,
+    18785,
+    7886,
+    5820
+   ],
+   "parent": [
+    1,
+    10
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.954,
+    "Discovery+Harmless+Persistence": 0.031,
+    "Discovery+Execution+Persistence": 0.015
+   },
+   "kinds": {
+    "small bot (2-99)": 0.923,
+    "one-off": 0.077
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 53,
+   "name": "Automated Password Change Attempts with System Reconnaissance",
+   "summary": "This group of sessions involves system reconnaissance and automated attempts to change user passwords using a variety of usernames, followed by random strings. The attacker gathers system details and writes to temporary files while cleaning up traces of activity.",
+   "size": 87,
+   "exemplar_indices": [
+    13433,
+    18807,
+    11459,
+    14098,
+    4001,
+    2639,
+    13886,
+    19092
+   ],
+   "parent": [
+    1,
+    10
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.943,
+    "Discovery+Execution+Persistence": 0.023,
+    "Discovery": 0.011
+   },
+   "kinds": {
+    "small bot (2-99)": 0.897,
+    "one-off": 0.103
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 54,
+   "name": "Password attempts with english and administrador variations",
+   "summary": "",
+   "size": 71,
+   "exemplar_indices": [
+    1308,
+    3902,
+    7400,
+    16836,
+    14703,
+    18902,
+    5649,
+    7843
+   ],
+   "parent": [
+    1,
+    11
+   ],
+   "tactics": {
+    "Discovery+Persistence": 1.0
+   },
+   "kinds": {
+    "small bot (2-99)": 0.887,
+    "big bot (100+)": 0.099,
+    "one-off": 0.014
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 55,
+   "name": "dictionary password persistence setup",
+   "summary": "This group of sessions involves system reconnaissance, password changes using dictionary words, and file manipulation in temporary directories, likely aimed at establishing persistence.",
+   "size": 87,
+   "exemplar_indices": [
+    5611,
+    3325,
+    10556,
+    2602,
+    9407,
+    16232,
+    16889,
+    6798
+   ],
+   "parent": [
+    1,
+    11
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.943,
+    "Discovery+Execution+Persistence": 0.034,
+    "Discovery+Harmless+Persistence": 0.023
+   },
+   "kinds": {
+    "small bot (2-99)": 1.0
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 56,
+   "name": "Echoed Username Password Manipulation and System Reconnaissance",
+   "summary": "This group of SSH honeypot sessions involves system reconnaissance and credential manipulation using echoed usernames as passwords. The sessions gather system information, change passwords for specific usernames, and manipulate temporary files, indicating a scripted attack aimed at persistence or data collection.",
+   "size": 63,
+   "exemplar_indices": [
+    1237,
+    10191,
+    9252,
+    12233,
+    881,
+    2925,
+    15489,
+    6691
+   ],
+   "parent": [
+    1,
+    11
+   ],
+   "tactics": {
+    "Discovery+Persistence": 1.0
+   },
+   "kinds": {
+    "small bot (2-99)": 0.683,
+    "big bot (100+)": 0.317
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 57,
+   "name": "Admin User Password Changes with System Profiling",
+   "summary": "This group of SSH honeypot sessions involves system reconnaissance and automated password modification attempts for specific usernames, followed by file manipulation in temporary directories. The attacker uses a scripted approach to gather system information and alter credentials, targeting usernames like 'anjen', 'alisa', and others.",
+   "size": 151,
+   "exemplar_indices": [
+    3696,
+    2904,
+    5053,
+    18935,
+    6251,
+    14359,
+    3481,
+    14017
+   ],
+   "parent": [
+    1,
+    15
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.94,
+    "Discovery+Harmless+Persistence": 0.033,
+    "Discovery": 0.013
+   },
+   "kinds": {
+    "small bot (2-99)": 0.801,
+    "big bot (100+)": 0.113,
+    "one-off": 0.086
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 58,
+   "name": "Password attempts with christin and juliann variations",
+   "summary": "",
+   "size": 66,
+   "exemplar_indices": [
+    10236,
+    12335,
+    16055,
+    6611,
+    3038,
+    10602,
+    11121,
+    15005
+   ],
+   "parent": [
+    1,
+    15
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.909,
+    "Discovery+Harmless+Persistence": 0.061,
+    "Discovery": 0.03
+   },
+   "kinds": {
+    "small bot (2-99)": 0.939,
+    "one-off": 0.061
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 59,
+   "name": "Admin User Password Updates with CPU and Memory Checks",
+   "summary": "This group of SSH honeypot sessions involves system reconnaissance, password manipulation using `echo` and `passwd`, and file operations in `/var/tmp/` and `/tmp/`. Attackers gather system information, change passwords for various usernames, and leave traces in temporary files. The sessions follow a consistent pattern, indicating an automated attack focused on credential compromise and system profiling.",
+   "size": 107,
+   "exemplar_indices": [
+    10818,
+    10384,
+    12815,
+    8326,
+    14213,
+    17856,
+    4379,
+    603
+   ],
+   "parent": [
+    1,
+    14
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.935,
+    "Discovery+Harmless+Persistence": 0.037,
+    "Discovery+Execution+Persistence": 0.009
+   },
+   "kinds": {
+    "small bot (2-99)": 0.944,
+    "one-off": 0.056
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 60,
+   "name": "System Reconnaissance with Password Echo Manipulation",
+   "summary": "This group of sessions involves system reconnaissance and credential manipulation, with attackers using consistent commands to gather system information and modify passwords, often targeting temporary files and specific user accounts.",
+   "size": 84,
+   "exemplar_indices": [
+    8919,
+    15037,
+    5311,
+    4044,
+    8179,
+    4860,
+    4004,
+    7461
+   ],
+   "parent": [
+    1,
+    14
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.952,
+    "Discovery+Harmless+Persistence": 0.048
+   },
+   "kinds": {
+    "small bot (2-99)": 0.976,
+    "one-off": 0.024
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 61,
+   "name": "System Reconnaissance with Password Manipulation and Admin User",
+   "summary": "This group of sessions involves automated system reconnaissance, password manipulation, and file operations, likely aimed at gathering information and establishing persistence.",
+   "size": 466,
+   "exemplar_indices": [
+    19990,
+    19979,
+    13128,
+    13820,
+    13799,
+    13657,
+    13630,
+    13606
+   ],
+   "parent": [
+    1,
+    17
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.951,
+    "Discovery+Harmless+Persistence": 0.041,
+    "Discovery": 0.002
+   },
+   "kinds": {
+    "big bot (100+)": 0.951,
+    "small bot (2-99)": 0.045,
+    "one-off": 0.004
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 62,
+   "name": "admin password brute force with cleanup",
+   "summary": "This group involves automated attempts to change the 'admin' user's password using weak or dictionary-based credentials, followed by system reconnaissance and temporary file manipulation.",
+   "size": 64,
+   "exemplar_indices": [
+    2629,
+    7045,
+    9338,
+    2488,
+    2938,
+    17558,
+    5232,
+    1885
+   ],
+   "parent": [
+    1,
+    16
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.938,
+    "Discovery": 0.031,
+    "Defense Evasion+Discovery": 0.016
+   },
+   "kinds": {
+    "small bot (2-99)": 0.438,
+    "big bot (100+)": 0.375,
+    "one-off": 0.188
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 63,
+   "name": "System Reconnaissance with Root Password Reset and Temp File Manipulation",
+   "summary": "This group involves attackers performing system reconnaissance, manipulating credentials, and creating temporary files with arbitrary content, culminating in a decoded command execution. The use of dictionary-like passwords and file manipulation in `/tmp` and `/var/tmp` are key identifiers.",
+   "size": 57,
+   "exemplar_indices": [
+    18928,
+    9873,
+    17323,
+    4109,
+    10696,
+    17389,
+    19082,
+    3738
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 0.965,
+    "Discovery+Persistence": 0.035
+   },
+   "kinds": {
+    "small bot (2-99)": 0.667,
+    "one-off": 0.333
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 64,
+   "name": "Root password echo with welcome and testing variations",
+   "summary": "",
+   "size": 67,
+   "exemplar_indices": [
+    5104,
+    8131,
+    707,
+    17763,
+    1517,
+    14049,
+    6902,
+    7474
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 1.0
+   },
+   "kinds": {
+    "small bot (2-99)": 0.806,
+    "one-off": 0.194
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 65,
+   "name": "root dictionary password persistence and cleanup",
+   "summary": "This group of sessions involves system reconnaissance, root password changes, and the creation of temporary files with dictionary-based passwords, followed by cleanup attempts and execution of encoded commands.",
+   "size": 59,
+   "exemplar_indices": [
+    7013,
+    17158,
+    2899,
+    16540,
+    16678,
+    13498,
+    9943,
+    2073
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 1.0
+   },
+   "kinds": {
+    "small bot (2-99)": 0.881,
+    "one-off": 0.119
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 66,
+   "name": "admin username password change and recon",
+   "summary": "Attackers attempt to change passwords for various usernames, perform system reconnaissance, and manipulate temporary files, with a focus on writing credentials to `/tmp/up.txt`.",
+   "size": 50,
+   "exemplar_indices": [
+    8,
+    6495,
+    9162,
+    4886,
+    4218,
+    11224,
+    7693,
+    1720
+   ],
+   "parent": [
+    1,
+    16
+   ],
+   "tactics": {
+    "Discovery+Persistence": 1.0
+   },
+   "kinds": {
+    "small bot (2-99)": 0.94,
+    "one-off": 0.06
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 67,
+   "name": "Automated Reconnaissance with Admin Credential File Creation",
+   "summary": "This group involves automated reconnaissance and credential manipulation, focusing on system information gathering, password changes, and temporary file operations, with a consistent script-like structure across sessions.",
+   "size": 112,
+   "exemplar_indices": [
+    1010,
+    1945,
+    18909,
+    15310,
+    10636,
+    16872,
+    2182,
+    17045
+   ],
+   "parent": [
+    1,
+    16
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.973,
+    "Discovery+Execution+Persistence": 0.009,
+    "Discovery+Harmless+Persistence": 0.009
+   },
+   "kinds": {
+    "one-off": 0.795,
+    "small bot (2-99)": 0.205
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 68,
+   "name": "Root password dictionary attacks with qwerty, asd, zxcv variations",
+   "summary": "",
+   "size": 71,
+   "exemplar_indices": [
+    7767,
+    4835,
+    5420,
+    304,
+    3211,
+    18064,
+    16576,
+    7104
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 1.0
+   },
+   "kinds": {
+    "small bot (2-99)": 0.761,
+    "one-off": 0.239
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 69,
+   "name": "Root password dictionary attacks with lollollol, leinad, lailailai variations",
+   "summary": "",
+   "size": 82,
+   "exemplar_indices": [
+    9154,
+    4554,
+    11294,
+    3967,
+    12938,
+    7084,
+    1756,
+    17770
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 1.0
+   },
+   "kinds": {
+    "small bot (2-99)": 0.598,
+    "one-off": 0.402
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 70,
+   "name": "root random word tmp file creation",
+   "summary": "This group of sessions involves system reconnaissance, root password changes, and file manipulation in `/tmp` and `/var/tmp`, with a distinctive pattern of creating files like `/tmp/up.txt` containing `root <random_word>`.",
+   "size": 134,
+   "exemplar_indices": [
+    4123,
+    18971,
+    12529,
+    19649,
+    16383,
+    6045,
+    11447,
+    16221
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 0.993,
+    "Discovery": 0.007
+   },
+   "kinds": {
+    "small bot (2-99)": 0.687,
+    "one-off": 0.313
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 71,
+   "name": "root up txt patterned credentials",
+   "summary": "This group of SSH honeypot sessions involves system reconnaissance, root password changes, and the creation of a file named `up.txt` in `/tmp` with patterned root credentials. The attacker also attempts to decode and execute commands, indicating an effort to establish persistence and gather system information.",
+   "size": 134,
+   "exemplar_indices": [
+    2949,
+    10228,
+    3203,
+    9333,
+    6471,
+    2198,
+    14991,
+    16324
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 0.985,
+    "Discovery+Persistence": 0.015
+   },
+   "kinds": {
+    "small bot (2-99)": 0.582,
+    "one-off": 0.224,
+    "big bot (100+)": 0.194
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 72,
+   "name": "system recon with dictionary credentials and file manipulation",
+   "summary": "This group of sessions focuses on system reconnaissance, credential manipulation, and file operations, with a notable emphasis on dictionary-based passwords and obfuscated command execution.",
+   "size": 185,
+   "exemplar_indices": [
+    19924,
+    293,
+    327,
+    311,
+    788,
+    820,
+    1172,
+    712
+   ],
+   "parent": [
+    1,
+    19
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 1.0
+   },
+   "kinds": {
+    "big bot (100+)": 0.757,
+    "small bot (2-99)": 0.13,
+    "one-off": 0.114
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 73,
+   "name": "root password reset and temp file credential storage",
+   "summary": "This group of sessions involves system reconnaissance, root password changes, and credential storage in temporary files, with a focus on persistence and automated attack patterns.",
+   "size": 82,
+   "exemplar_indices": [
+    8650,
+    4280,
+    10070,
+    3956,
+    2354,
+    14123,
+    2962,
+    12834
+   ],
+   "parent": [
+    1,
+    18
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 1.0
+   },
+   "kinds": {
+    "small bot (2-99)": 0.817,
+    "one-off": 0.183
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 74,
+   "name": "root tmp up txt dictionary credential attack",
+   "summary": "This group of sessions involves system reconnaissance, root password changes, and temporary file manipulation, with a focus on dictionary-based credential attacks using the `/tmp/up.txt` file.",
+   "size": 215,
+   "exemplar_indices": [
+    14474,
+    8343,
+    6130,
+    14949,
+    14743,
+    19873,
+    7937,
+    17343
+   ],
+   "parent": [
+    1,
+    18
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 1.0
+   },
+   "kinds": {
+    "small bot (2-99)": 0.688,
+    "one-off": 0.312
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 75,
+   "name": "system recon root backdoor var tmp",
+   "summary": "This group of sessions involves system reconnaissance, root password modification, file manipulation in /var/tmp, and potential backdoor setup using obfuscated commands and persistence techniques.",
+   "size": 1936,
+   "exemplar_indices": [
+    12944,
+    13049,
+    13026,
+    13025,
+    13021,
+    13016,
+    13008,
+    12992
+   ],
+   "parent": [
+    1,
+    20
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 1.0
+   },
+   "kinds": {
+    "big bot (100+)": 0.992,
+    "one-off": 0.008
+   }
+  },
+  {
+   "layer": 0,
+   "cluster": 76,
+   "name": "Root password change with tmp file manipulation and encoded commands",
+   "summary": "This group of sessions involves system reconnaissance, root password changes, temporary file manipulation, and potential payload decoding, indicating a scripted attack focused on credential compromise and system enumeration.",
+   "size": 65,
+   "exemplar_indices": [
+    15164,
+    1377,
+    12288,
+    6647,
+    7906,
+    2570,
+    11958,
+    2929
+   ],
+   "parent": [
+    1,
+    20
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 1.0
+   },
+   "kinds": {
+    "one-off": 0.969,
+    "small bot (2-99)": 0.031
+   }
+  },
+  {
+   "layer": 1,
+   "cluster": 0,
+   "name": "SSH Backdoor via Authorized Keys",
+   "summary": "",
+   "size": 493,
+   "exemplar_indices": [
+    13843,
+    6587,
+    14765,
+    10425,
+    4289,
+    12167,
+    711,
+    522
+   ],
+   "parent": [
+    3,
+    0
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 0.961,
+    "Discovery+Execution": 0.039
+   },
+   "kinds": {
+    "one-off": 0.621,
+    "big bot (100+)": 0.245,
+    "small bot (2-99)": 0.134
+   }
+  },
+  {
+   "layer": 1,
+   "cluster": 1,
+   "name": "Reconnaissance File Manipulation Script Execution",
+   "summary": "This group of SSH honeypot sessions involves attackers conducting system reconnaissance, manipulating files in /dev/shm using BusyBox, gathering CPU and system details, resetting root passwords via chpasswd, and downloading and executing remote scripts with tools like wget and tftp, all while attempting to cover their tracks.",
+   "size": 1709,
+   "exemplar_indices": [
+    13037
+   ],
+   "parent": [
+    2,
+    0
+   ],
+   "tactics": {
+    "Defense Evasion+Discovery": 0.854,
+    "Discovery+Persistence": 0.054,
+    "Execution": 0.029
+   },
+   "kinds": {
+    "big bot (100+)": 0.894,
+    "one-off": 0.072,
+    "small bot (2-99)": 0.035
+   }
+  },
+  {
+   "layer": 1,
+   "cluster": 2,
+   "name": "Admin Password Brute Force",
+   "summary": "",
+   "size": 241,
+   "exemplar_indices": [
+    272,
+    602,
+    937,
+    691,
+    965,
+    1921,
+    1557,
+    1150
+   ],
+   "parent": [
+    3,
+    0
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.992,
+    "Discovery": 0.008
+   },
+   "kinds": {
+    "big bot (100+)": 0.631,
+    "small bot (2-99)": 0.303,
+    "one-off": 0.066
+   }
+  },
+  {
+   "layer": 1,
+   "cluster": 3,
+   "name": "root password p at random manipulation",
+   "summary": "This group involves system reconnaissance, root password changes using a `P@<R>` pattern, and file manipulation in `/tmp` and `/var/tmp`, with attempts to decode and execute commands.",
+   "size": 299,
+   "exemplar_indices": [
+    1415,
+    15981,
+    19125,
+    16795,
+    11749,
+    15508,
+    6604,
+    16461
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 0.732,
+    "Discovery+Persistence": 0.258,
+    "Discovery": 0.003
+   },
+   "kinds": {
+    "small bot (2-99)": 0.495,
+    "big bot (100+)": 0.334,
+    "one-off": 0.171
+   }
+  },
+  {
+   "layer": 1,
+   "cluster": 4,
+   "name": "Automated QAZ WSX Password Reconnaissance",
+   "summary": "This group involves automated system reconnaissance and password modification attempts using variations of the '1qaz@wsx' and '!QAZ@<R>' password patterns. Attackers gather system information, attempt to change passwords, and manipulate temporary files in a scripted manner.",
+   "size": 251,
+   "exemplar_indices": [
+    22,
+    16928,
+    7471,
+    19758,
+    7933,
+    2807,
+    1064,
+    387
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.873,
+    "Discovery+Execution+Persistence": 0.116,
+    "Discovery": 0.012
+   },
+   "kinds": {
+    "small bot (2-99)": 0.542,
+    "big bot (100+)": 0.315,
+    "one-off": 0.143
+   }
+  },
+  {
+   "layer": 1,
+   "cluster": 5,
+   "name": "Automated root password and tmp file manipulation",
+   "summary": "This group of SSH honeypot sessions involves automated system reconnaissance, root password changes, and file manipulation in temporary directories. Attackers create files with a distinctive `root <username>` pattern in `/tmp/up.txt`, suggesting a focused effort to establish control or exfiltrate data. The sessions also include delayed and encoded commands, indicating attempts to maintain persistence or execute further malicious actions.",
+   "size": 203,
+   "exemplar_indices": [
+    19150,
+    14494,
+    12758,
+    11963,
+    1808,
+    1068,
+    16444,
+    6654
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 0.961,
+    "Discovery+Persistence": 0.02,
+    "Discovery": 0.01
+   },
+   "kinds": {
+    "small bot (2-99)": 0.552,
+    "one-off": 0.448
+   }
+  },
+  {
+   "layer": 1,
+   "cluster": 6,
+   "name": "automated root recon with qwerty admin",
+   "summary": "This group involves automated system reconnaissance and credential manipulation, focusing on root password resets using dictionary-based passwords, including 'qwerty' and 'admin' variations. File manipulation in temporary directories and system exploration commands suggest an attempt to establish persistence and gather system information.",
+   "size": 187,
+   "exemplar_indices": [
+    18062,
+    7097,
+    11424,
+    18698,
+    18333,
+    9856,
+    6099,
+    13590
+   ],
+   "parent": [
+    3,
+    0
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.973,
+    "Discovery+Execution+Persistence": 0.011,
+    "Discovery+Execution": 0.005
+   },
+   "kinds": {
+    "one-off": 0.615,
+    "big bot (100+)": 0.283,
+    "small bot (2-99)": 0.102
+   }
+  },
+  {
+   "layer": 1,
+   "cluster": 7,
+   "name": "Admin Credential Manipulation Reconnaissance",
+   "summary": "This group of sessions involves system reconnaissance and credential manipulation, with a focus on the 'admin' user. The attacker gathers system information, attempts password changes using variations of 'admin', and creates temporary files in `/tmp` and `/var/tmp`. The sessions exhibit a scripted pattern, indicating an automated attack aimed at exploiting weak credentials.",
+   "size": 326,
+   "exemplar_indices": [
+    2982,
+    2688,
+    12189,
+    5222,
+    15387,
+    15748,
+    15384,
+    15354
+   ],
+   "parent": [
+    2,
+    2
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.979,
+    "Discovery+Harmless+Persistence": 0.009,
+    "Discovery": 0.006
+   },
+   "kinds": {
+    "small bot (2-99)": 0.472,
+    "big bot (100+)": 0.35,
+    "one-off": 0.178
+   }
+  },
+  {
+   "layer": 1,
+   "cluster": 8,
+   "name": "p@ pattern system reconnaissance",
+   "summary": "This group of SSH honeypot sessions involves system reconnaissance, credential manipulation, and persistence. Attackers gather system information, change passwords using a distinctive `p@<R>` pattern, and create/delete temporary files. The sessions reflect a methodical approach to gaining and maintaining access, with a focus on stealth and persistence.",
+   "size": 362,
+   "exemplar_indices": [
+    1198,
+    1368,
+    11706,
+    15421,
+    1764,
+    17461,
+    6952,
+    16779
+   ],
+   "parent": [
+    2,
+    2
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.97,
+    "Discovery+Execution+Persistence": 0.019,
+    "Discovery+Harmless+Persistence": 0.011
+   },
+   "kinds": {
+    "one-off": 0.649,
+    "big bot (100+)": 0.298,
+    "small bot (2-99)": 0.052
+   }
+  },
+  {
+   "layer": 1,
+   "cluster": 9,
+   "name": "Automated Credential Testing with System Reconnaissance Patterns",
+   "summary": "This group of sessions focuses on system reconnaissance and credential manipulation, with attackers gathering system information, testing passwords, and creating temporary files. The consistent use of password change attempts and system monitoring commands indicates an automated or scripted approach to establish persistence or test credentials.",
+   "size": 2169,
+   "exemplar_indices": [
+    18836,
+    2618,
+    16333,
+    15137,
+    11557,
+    14831,
+    2472,
+    17346
+   ],
+   "parent": [
+    2,
+    4
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.973,
+    "Discovery+Harmless+Persistence": 0.014,
+    "Discovery+Execution+Persistence": 0.012
+   },
+   "kinds": {
+    "small bot (2-99)": 1.0
+   }
+  },
+  {
+   "layer": 1,
+   "cluster": 10,
+   "name": "Automated Reconnaissance and Password Attempts",
+   "summary": "This group involves automated system reconnaissance and password change attempts using various usernames, often followed by random strings. The attacker gathers system details, writes to temporary files, and cleans up traces of activity, indicating a scripted and stealthy approach.",
+   "size": 173,
+   "exemplar_indices": [
+    13433,
+    9663,
+    18807,
+    8107,
+    11459,
+    14098,
+    4001,
+    11935
+   ],
+   "parent": [
+    2,
+    2
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.954,
+    "Discovery+Harmless+Persistence": 0.017,
+    "Discovery+Execution+Persistence": 0.017
+   },
+   "kinds": {
+    "small bot (2-99)": 0.902,
+    "one-off": 0.098
+   }
+  },
+  {
+   "layer": 1,
+   "cluster": 11,
+   "name": "echoed username password manipulation script",
+   "summary": "This group involves system reconnaissance and credential manipulation, with attackers changing passwords for various usernames by echoing them into the password field. The sessions gather system information, manipulate temporary files, and check for scheduled tasks and active processes, suggesting a scripted attack aimed at persistence and further exploitation.",
+   "size": 441,
+   "exemplar_indices": [
+    4814,
+    4033,
+    17258,
+    3077,
+    18610,
+    11783,
+    5004,
+    4457
+   ],
+   "parent": [
+    2,
+    3
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.973,
+    "Discovery+Harmless+Persistence": 0.018,
+    "Discovery+Execution+Persistence": 0.009
+   },
+   "kinds": {
+    "small bot (2-99)": 0.853,
+    "big bot (100+)": 0.145,
+    "one-off": 0.002
+   }
+  },
+  {
+   "layer": 1,
+   "cluster": 12,
+   "name": "Automated Password Manipulation with Random Passwords and Admin User",
+   "summary": "This group of SSH honeypot sessions involves automated system reconnaissance and credential manipulation, with repeated attempts to modify the password file using hardcoded passwords and dictionary-based attacks. The attacker probes system details, creates temporary files, and employs scripts to maintain persistence.",
+   "size": 1794,
+   "exemplar_indices": [
+    300,
+    13168,
+    13258,
+    13257,
+    13255,
+    13254,
+    13627,
+    13233
+   ],
+   "parent": [
+    2,
+    3
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.996,
+    "Discovery+Execution+Persistence": 0.002,
+    "Discovery+Harmless+Persistence": 0.002
+   },
+   "kinds": {
+    "big bot (100+)": 0.967,
+    "small bot (2-99)": 0.033
+   }
+  },
+  {
+   "layer": 1,
+   "cluster": 13,
+   "name": "Dictionary Password Brute Force with System Reconnaissance",
+   "summary": "This group of sessions involves system reconnaissance, password manipulation using dictionary words, and temporary file creation, likely part of an automated brute-force attack.",
+   "size": 179,
+   "exemplar_indices": [
+    5068,
+    4778,
+    4179,
+    8993,
+    19752,
+    5899,
+    9998,
+    14928
+   ],
+   "parent": [
+    2,
+    3
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.978,
+    "Discovery+Execution+Persistence": 0.022
+   },
+   "kinds": {
+    "small bot (2-99)": 1.0
+   }
+  },
+  {
+   "layer": 1,
+   "cluster": 14,
+   "name": "Admin Password Updates with System Checks",
+   "summary": "This group of SSH honeypot sessions involves automated system reconnaissance and credential manipulation. Attackers gather system information, modify passwords for various usernames using `echo` and `passwd`, and manipulate temporary files in `/tmp` and `/var/tmp`. The sessions follow a consistent pattern, indicating a scripted attack focused on credential compromise and system profiling.",
+   "size": 196,
+   "exemplar_indices": [
+    8919,
+    10818,
+    4927,
+    15037,
+    16248,
+    3913,
+    1190,
+    19751
+   ],
+   "parent": [
+    2,
+    2
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.939,
+    "Discovery+Harmless+Persistence": 0.046,
+    "Discovery+Execution+Persistence": 0.005
+   },
+   "kinds": {
+    "small bot (2-99)": 0.949,
+    "one-off": 0.051
+   }
+  },
+  {
+   "layer": 1,
+   "cluster": 15,
+   "name": "Admin Password Changes with System Profiling",
+   "summary": "This group of SSH honeypot sessions involves automated system reconnaissance and password modification attempts for specific usernames, followed by file manipulation in temporary directories. The attacker uses a scripted approach to gather system information and alter credentials, targeting usernames like 'anjen', 'alisa', 'christin', and 'juliann'. The sessions focus on local system manipulation without evidence of external communication or file downloads.",
+   "size": 221,
+   "exemplar_indices": [
+    3696,
+    2904,
+    10236,
+    12335,
+    16055,
+    6611,
+    9256,
+    3038
+   ],
+   "parent": [
+    2,
+    2
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.932,
+    "Discovery+Harmless+Persistence": 0.041,
+    "Discovery": 0.018
+   },
+   "kinds": {
+    "small bot (2-99)": 0.846,
+    "big bot (100+)": 0.077,
+    "one-off": 0.077
+   }
+  },
+  {
+   "layer": 1,
+   "cluster": 16,
+   "name": "Automated admin password brute force",
+   "summary": "This group involves automated attempts to change passwords for 'admin' and other usernames using weak or dictionary-based credentials, followed by system reconnaissance and temporary file manipulation, with a focus on storing credentials in `/tmp/up.txt` and cleaning up traces of activity.",
+   "size": 398,
+   "exemplar_indices": [
+    13197,
+    6002,
+    16346,
+    15428,
+    10428,
+    3545,
+    14199,
+    19637
+   ],
+   "parent": [
+    3,
+    0
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.96,
+    "Discovery": 0.018,
+    "Discovery+Execution+Persistence": 0.01
+   },
+   "kinds": {
+    "small bot (2-99)": 0.553,
+    "one-off": 0.319,
+    "big bot (100+)": 0.128
+   }
+  },
+  {
+   "layer": 1,
+   "cluster": 17,
+   "name": "System Reconnaissance with Password Manipulation and Admin User",
+   "summary": "This group of sessions involves automated system reconnaissance, password manipulation, and file operations, likely aimed at gathering information and establishing persistence.",
+   "size": 466,
+   "exemplar_indices": [
+    19990,
+    19979,
+    13128,
+    13820,
+    13799,
+    13657,
+    13630,
+    13606
+   ],
+   "parent": [
+    3,
+    0
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.951,
+    "Discovery+Harmless+Persistence": 0.041,
+    "Discovery": 0.002
+   },
+   "kinds": {
+    "big bot (100+)": 0.951,
+    "small bot (2-99)": 0.045,
+    "one-off": 0.004
+   }
+  },
+  {
+   "layer": 1,
+   "cluster": 18,
+   "name": "root tmp up txt dictionary attack",
+   "summary": "This group of sessions involves system reconnaissance, root password changes, and temporary file manipulation, with a focus on dictionary-based credential attacks using the `/tmp/up.txt` file. The attacker gathers system information, changes the root password, and stores credentials in temporary files, suggesting an automated attack aimed at persistence and further exploitation.",
+   "size": 319,
+   "exemplar_indices": [
+    13170,
+    14474,
+    6130,
+    8343,
+    10070,
+    14949,
+    16347,
+    13866
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 1.0
+   },
+   "kinds": {
+    "small bot (2-99)": 0.712,
+    "one-off": 0.288
+   }
+  },
+  {
+   "layer": 1,
+   "cluster": 19,
+   "name": "system recon with dictionary credentials and file manipulation",
+   "summary": "This group of sessions focuses on system reconnaissance, credential manipulation, and file operations, with a notable emphasis on dictionary-based passwords and obfuscated command execution.",
+   "size": 185,
+   "exemplar_indices": [
+    19924,
+    293,
+    327,
+    311,
+    788,
+    820,
+    1172,
+    712
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 1.0
+   },
+   "kinds": {
+    "big bot (100+)": 0.757,
+    "small bot (2-99)": 0.13,
+    "one-off": 0.114
+   }
+  },
+  {
+   "layer": 1,
+   "cluster": 20,
+   "name": "Root Backdoor via tmp File",
+   "summary": "",
+   "size": 2099,
+   "exemplar_indices": [
+    12168,
+    12360,
+    12349,
+    12341,
+    12334,
+    12333,
+    12326,
+    12314
+   ],
+   "parent": [
+    2,
+    1
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 1.0
+   },
+   "kinds": {
+    "big bot (100+)": 0.915,
+    "one-off": 0.081,
+    "small bot (2-99)": 0.005
+   }
+  },
+  {
+   "layer": 2,
+   "cluster": 0,
+   "name": "Reconnaissance File Manipulation Script Execution",
+   "summary": "This group of SSH honeypot sessions involves attackers conducting system reconnaissance, manipulating files in /dev/shm using BusyBox, gathering CPU and system details, resetting root passwords via chpasswd, and downloading and executing remote scripts with tools like wget and tftp, all while attempting to cover their tracks.",
+   "size": 1709,
+   "exemplar_indices": [
+    13037
+   ],
+   "parent": [
+    3,
+    0
+   ],
+   "tactics": {
+    "Defense Evasion+Discovery": 0.854,
+    "Discovery+Persistence": 0.054,
+    "Execution": 0.029
+   },
+   "kinds": {
+    "big bot (100+)": 0.894,
+    "one-off": 0.072,
+    "small bot (2-99)": 0.035
+   }
+  },
+  {
+   "layer": 2,
+   "cluster": 1,
+   "name": "Automated root password dictionary attack",
+   "summary": "This group involves automated system reconnaissance, root password changes with dictionary-based credentials, and file manipulation in temporary directories, focusing on patterns like `root:<R>` and `/tmp/up.txt`.",
+   "size": 7391,
+   "exemplar_indices": [
+    11508,
+    14673,
+    18381,
+    19924,
+    8670,
+    8854,
+    19713,
+    293
+   ],
+   "parent": [
+    3,
+    0
+   ],
+   "tactics": {
+    "Discovery+Execution+Persistence": 0.937,
+    "Discovery+Persistence": 0.059,
+    "Discovery": 0.003
+   },
+   "kinds": {
+    "small bot (2-99)": 0.406,
+    "big bot (100+)": 0.332,
+    "one-off": 0.263
+   }
+  },
+  {
+   "layer": 2,
+   "cluster": 2,
+   "name": "Admin p@ pattern reconnaissance",
+   "summary": "This group involves automated system reconnaissance and credential manipulation, with attackers gathering system information, attempting password changes using variations of 'admin' or a distinctive `p@<R>` pattern, and creating/deleting temporary files. The sessions reflect a scripted approach aimed at exploiting weak credentials and establishing persistence.",
+   "size": 1924,
+   "exemplar_indices": [
+    13454,
+    10236,
+    7601,
+    5644,
+    10128,
+    3719,
+    11270,
+    13941
+   ],
+   "parent": [
+    3,
+    0
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.951,
+    "Discovery+Harmless+Persistence": 0.026,
+    "Discovery": 0.01
+   },
+   "kinds": {
+    "small bot (2-99)": 0.623,
+    "one-off": 0.247,
+    "big bot (100+)": 0.129
+   }
+  },
+  {
+   "layer": 2,
+   "cluster": 3,
+   "name": "Automated Dictionary Password Script",
+   "summary": "This group involves automated system reconnaissance and credential manipulation using scripts to change passwords with hardcoded, dictionary-based, and echoed usernames. Attackers probe system details, create temporary files, and clean up to maintain persistence.",
+   "size": 2478,
+   "exemplar_indices": [
+    16211,
+    9868,
+    9854,
+    9851,
+    9975,
+    9971,
+    9962,
+    9959
+   ],
+   "parent": [
+    3,
+    0
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.99,
+    "Discovery+Harmless+Persistence": 0.006,
+    "Discovery+Execution+Persistence": 0.005
+   },
+   "kinds": {
+    "big bot (100+)": 0.726,
+    "small bot (2-99)": 0.274,
+    "one-off": 0.0
+   }
+  },
+  {
+   "layer": 2,
+   "cluster": 4,
+   "name": "Automated Credential Testing with System Reconnaissance Patterns",
+   "summary": "This group of sessions focuses on system reconnaissance and credential manipulation, with attackers gathering system information, testing passwords, and creating temporary files. The consistent use of password change attempts and system monitoring commands indicates an automated or scripted approach to establish persistence or test credentials.",
+   "size": 2169,
+   "exemplar_indices": [
+    18836,
+    2618,
+    16333,
+    15137,
+    11557,
+    14831,
+    2472,
+    17346
+   ],
+   "parent": [
+    3,
+    0
+   ],
+   "tactics": {
+    "Discovery+Persistence": 0.973,
+    "Discovery+Harmless+Persistence": 0.014,
+    "Discovery+Execution+Persistence": 0.012
+   },
+   "kinds": {
+    "small bot (2-99)": 1.0
+   }
+  }
+ ]
+}

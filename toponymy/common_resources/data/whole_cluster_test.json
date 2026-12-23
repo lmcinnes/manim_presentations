@@ -1,0 +1,315 @@
+{
+ "forward_local_name_summary": {
+  "Toponymy|Sonnet": [
+   0.5156,
+   0.4686,
+   0.5603
+  ],
+  "Toponymy|Haiku": [
+   0.4913,
+   0.4468,
+   0.535
+  ],
+  "Whole|Sonnet": [
+   0.4931,
+   0.447,
+   0.5371
+  ],
+  "Whole|Haiku": [
+   0.4965,
+   0.4508,
+   0.5409
+  ]
+ },
+ "forward_global_name_summary": {
+  "Toponymy|Sonnet": [
+   0.7431,
+   0.7063,
+   0.7789
+  ],
+  "Toponymy|Haiku": [
+   0.7274,
+   0.6892,
+   0.7652
+  ],
+  "Whole|Sonnet": [
+   0.75,
+   0.7111,
+   0.7865
+  ],
+  "Whole|Haiku": [
+   0.7483,
+   0.7093,
+   0.7868
+  ]
+ },
+ "n_topics_forward": 259,
+ "comparison": [
+  {
+   "game": "forward",
+   "kind": "local",
+   "desc": "name",
+   "namer": "Sonnet",
+   "whole": 0.431,
+   "toponymy": 0.444,
+   "diff": -0.014,
+   "lo": -0.051,
+   "hi": 0.023,
+   "topics": 259
+  },
+  {
+   "game": "forward",
+   "kind": "local",
+   "desc": "name",
+   "namer": "Haiku",
+   "whole": 0.414,
+   "toponymy": 0.444,
+   "diff": -0.03,
+   "lo": -0.071,
+   "hi": 0.01,
+   "topics": 259
+  },
+  {
+   "game": "forward",
+   "kind": "local",
+   "desc": "name+summary",
+   "namer": "Sonnet",
+   "whole": 0.486,
+   "toponymy": 0.51,
+   "diff": -0.024,
+   "lo": -0.061,
+   "hi": 0.011,
+   "topics": 259
+  },
+  {
+   "game": "forward",
+   "kind": "local",
+   "desc": "name+summary",
+   "namer": "Haiku",
+   "whole": 0.494,
+   "toponymy": 0.481,
+   "diff": 0.012,
+   "lo": -0.025,
+   "hi": 0.051,
+   "topics": 259
+  },
+  {
+   "game": "forward",
+   "kind": "global",
+   "desc": "name",
+   "namer": "Sonnet",
+   "whole": 0.746,
+   "toponymy": 0.742,
+   "diff": 0.005,
+   "lo": -0.024,
+   "hi": 0.033,
+   "topics": 259
+  },
+  {
+   "game": "forward",
+   "kind": "global",
+   "desc": "name",
+   "namer": "Haiku",
+   "whole": 0.739,
+   "toponymy": 0.744,
+   "diff": -0.005,
+   "lo": -0.033,
+   "hi": 0.022,
+   "topics": 259
+  },
+  {
+   "game": "forward",
+   "kind": "global",
+   "desc": "name+summary",
+   "namer": "Sonnet",
+   "whole": 0.75,
+   "toponymy": 0.746,
+   "diff": 0.004,
+   "lo": -0.022,
+   "hi": 0.031,
+   "topics": 259
+  },
+  {
+   "game": "forward",
+   "kind": "global",
+   "desc": "name+summary",
+   "namer": "Haiku",
+   "whole": 0.754,
+   "toponymy": 0.73,
+   "diff": 0.023,
+   "lo": -0.003,
+   "hi": 0.05,
+   "topics": 259
+  },
+  {
+   "game": "reverse",
+   "kind": "local",
+   "desc": "name",
+   "namer": "Sonnet",
+   "whole": 0.434,
+   "toponymy": 0.448,
+   "diff": -0.014,
+   "lo": -0.044,
+   "hi": 0.016,
+   "topics": 269
+  },
+  {
+   "game": "reverse",
+   "kind": "local",
+   "desc": "name",
+   "namer": "Haiku",
+   "whole": 0.434,
+   "toponymy": 0.458,
+   "diff": -0.024,
+   "lo": -0.056,
+   "hi": 0.006,
+   "topics": 269
+  },
+  {
+   "game": "reverse",
+   "kind": "local",
+   "desc": "name+summary",
+   "namer": "Sonnet",
+   "whole": 0.482,
+   "toponymy": 0.484,
+   "diff": -0.002,
+   "lo": -0.029,
+   "hi": 0.025,
+   "topics": 269
+  },
+  {
+   "game": "reverse",
+   "kind": "local",
+   "desc": "name+summary",
+   "namer": "Haiku",
+   "whole": 0.465,
+   "toponymy": 0.495,
+   "diff": -0.031,
+   "lo": -0.06,
+   "hi": -0.003,
+   "topics": 269
+  },
+  {
+   "game": "reverse",
+   "kind": "global",
+   "desc": "name",
+   "namer": "Sonnet",
+   "whole": 0.754,
+   "toponymy": 0.751,
+   "diff": 0.003,
+   "lo": -0.024,
+   "hi": 0.031,
+   "topics": 269
+  },
+  {
+   "game": "reverse",
+   "kind": "global",
+   "desc": "name",
+   "namer": "Haiku",
+   "whole": 0.754,
+   "toponymy": 0.737,
+   "diff": 0.016,
+   "lo": -0.009,
+   "hi": 0.041,
+   "topics": 269
+  },
+  {
+   "game": "reverse",
+   "kind": "global",
+   "desc": "name+summary",
+   "namer": "Sonnet",
+   "whole": 0.775,
+   "toponymy": 0.779,
+   "diff": -0.003,
+   "lo": -0.029,
+   "hi": 0.024,
+   "topics": 269
+  },
+  {
+   "game": "reverse",
+   "kind": "global",
+   "desc": "name+summary",
+   "namer": "Haiku",
+   "whole": 0.766,
+   "toponymy": 0.768,
+   "diff": -0.002,
+   "lo": -0.03,
+   "hi": 0.028,
+   "topics": 269
+  },
+  {
+   "game": "metadata",
+   "kind": "decade",
+   "desc": "name",
+   "namer": "Sonnet",
+   "whole": 0.544,
+   "toponymy": 0.589,
+   "diff": -0.044,
+   "lo": -0.111,
+   "hi": 0.028,
+   "topics": 180
+  },
+  {
+   "game": "metadata",
+   "kind": "decade",
+   "desc": "name",
+   "namer": "Haiku",
+   "whole": 0.567,
+   "toponymy": 0.533,
+   "diff": 0.033,
+   "lo": -0.022,
+   "hi": 0.089,
+   "topics": 180
+  },
+  {
+   "game": "metadata",
+   "kind": "decade",
+   "desc": "name+summary",
+   "namer": "Sonnet",
+   "whole": 0.578,
+   "toponymy": 0.639,
+   "diff": -0.061,
+   "lo": -0.117,
+   "hi": -0.006,
+   "topics": 180
+  },
+  {
+   "game": "metadata",
+   "kind": "decade",
+   "desc": "name+summary",
+   "namer": "Haiku",
+   "whole": 0.589,
+   "toponymy": 0.628,
+   "diff": -0.039,
+   "lo": -0.094,
+   "hi": 0.017,
+   "topics": 180
+  }
+ ],
+ "tokens": {
+  "toponymy_tokens_cl100k": 1027003,
+  "whole_tokens_cl100k_all_topics": 28599814,
+  "ratio": 27.8,
+  "whole_sent_claude_tokens": {
+   "claude-sonnet-5": 24645218,
+   "claude-haiku-5-5": 24645218
+  },
+  "whole_cost_usd": {
+   "claude-sonnet-5": 49.9,
+   "claude-haiku-5-5": 9.28
+  },
+  "unnamed_by_layer": {
+   "0": 0,
+   "1": 0,
+   "2": 5,
+   "3": 7
+  },
+  "topics_by_layer": {
+   "0": 201,
+   "1": 58,
+   "2": 15,
+   "3": 7
+  },
+  "largest_prompt_claude_tokens": 976308
+ }
+}
