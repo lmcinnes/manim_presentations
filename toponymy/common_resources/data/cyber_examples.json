@@ -1,0 +1,55 @@
+{
+ "events": [
+  {
+   "time": "2017-03-14 11:24",
+   "service": "sts",
+   "action": "GetCallerIdentity",
+   "error": "ok",
+   "identity": "user backup",
+   "agent": "aws-cli"
+  },
+  {
+   "time": "2018-07-31 13:35",
+   "service": "s3",
+   "action": "GetBucketAcl",
+   "error": "AccessDenied",
+   "identity": "user Level6",
+   "agent": "kali"
+  },
+  {
+   "time": "2019-03-16 16:53",
+   "service": "iam",
+   "action": "ListUsers",
+   "error": "AccessDenied",
+   "identity": "user backup",
+   "agent": "aws-cli"
+  },
+  {
+   "time": "2019-07-31 17:04",
+   "service": "iam",
+   "action": "GetPolicyVersion",
+   "error": "ok",
+   "identity": "user Level6",
+   "agent": "Boto3"
+  },
+  {
+   "time": "2019-08-21 23:23",
+   "service": "ec2",
+   "action": "RunInstances",
+   "error": "Client.RequestLimitExceeded",
+   "identity": "user Level6",
+   "agent": "Boto3"
+  },
+  {
+   "time": "2020-08-03 12:19",
+   "service": "ec2",
+   "action": "DescribeSnapshots",
+   "error": "ok",
+   "identity": "user backup",
+   "agent": "aws-cli"
+  }
+ ],
+ "n_events": 1939207,
+ "first": "2017-02-12",
+ "last": "2020-10-07"
+}

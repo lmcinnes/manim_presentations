@@ -1,0 +1,23 @@
+{
+ "corpus_posts": 18170,
+ "corpus_tokens": 4180119,
+ "topics": 281,
+ "naive_tokens": 10922334,
+ "toponymy_tokens": 906406,
+ "ratio": 12.1,
+ "biggest_topic": {
+  "tokens": 552761,
+  "name": "Religious Discussions",
+  "posts": 1535,
+  "layer": 3
+ },
+ "space_topic": {
+  "name": "space exploration and astronomy",
+  "posts": 794,
+  "naive_tokens": 205570,
+  "toponymy_tokens": 9607
+ },
+ "exemplars_per_topic": 8,
+ "tokenizer": "cl100k_base",
+ "overhead_per_prompt": 500
+}

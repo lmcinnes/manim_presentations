@@ -1,0 +1,8 @@
+SanarOpening
+SanarLegible
+SanarCyber
+SanarArchitecture
+SanarBeyond
+SanarThematicSearch
+SanarAgentic
+SanarFuture

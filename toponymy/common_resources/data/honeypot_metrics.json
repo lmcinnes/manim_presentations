@@ -1,0 +1,212 @@
+{
+ "sessions": 20000,
+ "kinds": {
+  "small bot (2-99)": 8845,
+  "big bot (100+)": 7266,
+  "one-off": 3889
+ },
+ "unclustered_blanked": {
+  "big bot (100+)": 0.038,
+  "small bot (2-99)": 0.366,
+  "one-off": 0.549
+ },
+ "unclustered_raw": {
+  "big bot (100+)": 0.508,
+  "small bot (2-99)": 0.582,
+  "one-off": 0.566
+ },
+ "fingerprint_agreement@10": 0.738,
+ "fingerprint_chance": 0.313,
+ "fingerprint_homogeneity": 0.676,
+ "fingerprint_ami": 0.424,
+ "top_layer_tactic_purity": [
+  {
+   "topic": "reconnaissance file manipulation script deployment",
+   "sessions": 1709,
+   "tactic_set": "Defense Evasion+Discovery",
+   "share": 0.854
+  },
+  {
+   "topic": "Automated Root Persistence Setup",
+   "sessions": 7391,
+   "tactic_set": "Discovery+Execution+Persistence",
+   "share": 0.937
+  },
+  {
+   "topic": "Admin Password Reconnaissance and Manipulation",
+   "sessions": 1924,
+   "tactic_set": "Discovery+Persistence",
+   "share": 0.951
+  },
+  {
+   "topic": "Automated Password Manipulation Reconnaissance",
+   "sessions": 2478,
+   "tactic_set": "Discovery+Persistence",
+   "share": 0.99
+  },
+  {
+   "topic": "HTTP-Based Password Manipulation with Diverse Usernames",
+   "sessions": 2169,
+   "tactic_set": "Discovery+Persistence",
+   "share": 0.973
+  }
+ ],
+ "layer_sizes": [
+  77,
+  21,
+  5
+ ],
+ "naming_test": {
+  "chance": 0.25,
+  "decoys": {
+   "name|nearest non-siblings|layer 0": {
+    "accuracy": 0.422,
+    "topics": 77
+   },
+   "name|nearest non-siblings|layer 1": {
+    "accuracy": 0.286,
+    "topics": 21
+   },
+   "name|nearest siblings|layer 0": {
+    "accuracy": 0.429,
+    "topics": 35
+   },
+   "name|nearest siblings|layer 1": {
+    "accuracy": 0.406,
+    "topics": 16
+   },
+   "name|nearest siblings|layer 2": {
+    "accuracy": 0.6,
+    "topics": 5
+   },
+   "name|random|layer 0": {
+    "accuracy": 0.513,
+    "topics": 77
+   },
+   "name|random|layer 1": {
+    "accuracy": 0.333,
+    "topics": 21
+   },
+   "name|random|layer 2": {
+    "accuracy": 0.6,
+    "topics": 5
+   },
+   "name+summary|nearest non-siblings|layer 0": {
+    "accuracy": 0.383,
+    "topics": 77
+   },
+   "name+summary|nearest non-siblings|layer 1": {
+    "accuracy": 0.31,
+    "topics": 21
+   },
+   "name+summary|nearest siblings|layer 0": {
+    "accuracy": 0.457,
+    "topics": 35
+   },
+   "name+summary|nearest siblings|layer 1": {
+    "accuracy": 0.312,
+    "topics": 16
+   },
+   "name+summary|nearest siblings|layer 2": {
+    "accuracy": 0.6,
+    "topics": 5
+   },
+   "name+summary|random|layer 0": {
+    "accuracy": 0.526,
+    "topics": 77
+   },
+   "name+summary|random|layer 1": {
+    "accuracy": 0.429,
+    "topics": 21
+   },
+   "name+summary|random|layer 2": {
+    "accuracy": 0.5,
+    "topics": 5
+   }
+  },
+  "deck_names_before_instruction": {
+   "name|nearest non-siblings|layer 0": {
+    "accuracy": 0.344,
+    "topics": 77
+   },
+   "name|nearest non-siblings|layer 1": {
+    "accuracy": 0.333,
+    "topics": 21
+   },
+   "name|nearest siblings|layer 0": {
+    "accuracy": 0.371,
+    "topics": 35
+   },
+   "name|nearest siblings|layer 1": {
+    "accuracy": 0.312,
+    "topics": 16
+   },
+   "name|nearest siblings|layer 2": {
+    "accuracy": 0.6,
+    "topics": 5
+   },
+   "name|random|layer 0": {
+    "accuracy": 0.448,
+    "topics": 77
+   },
+   "name|random|layer 1": {
+    "accuracy": 0.381,
+    "topics": 21
+   },
+   "name|random|layer 2": {
+    "accuracy": 0.5,
+    "topics": 5
+   },
+   "name+summary|nearest non-siblings|layer 0": {
+    "accuracy": 0.377,
+    "topics": 77
+   },
+   "name+summary|nearest non-siblings|layer 1": {
+    "accuracy": 0.357,
+    "topics": 21
+   },
+   "name+summary|nearest siblings|layer 0": {
+    "accuracy": 0.371,
+    "topics": 35
+   },
+   "name+summary|nearest siblings|layer 1": {
+    "accuracy": 0.312,
+    "topics": 16
+   },
+   "name+summary|nearest siblings|layer 2": {
+    "accuracy": 0.5,
+    "topics": 5
+   },
+   "name+summary|random|layer 0": {
+    "accuracy": 0.429,
+    "topics": 77
+   },
+   "name+summary|random|layer 1": {
+    "accuracy": 0.452,
+    "topics": 21
+   },
+   "name+summary|random|layer 2": {
+    "accuracy": 0.5,
+    "topics": 5
+   }
+  },
+  "judge_view": "commands shared by more than 30% of sessions removed"
+ },
+ "blanking": {
+  "raw": {
+   "fingerprint_agreement@10": 0.751,
+   "clusters": 103,
+   "unclustered": 0.519,
+   "fingerprint_homogeneity": 0.701,
+   "fingerprint_ami": 0.37
+  },
+  "blanked": {
+   "fingerprint_agreement@10": 0.739,
+   "clusters": 77,
+   "unclustered": 0.282,
+   "fingerprint_homogeneity": 0.676,
+   "fingerprint_ami": 0.424
+  },
+  "chance": 0.313
+ }
+}

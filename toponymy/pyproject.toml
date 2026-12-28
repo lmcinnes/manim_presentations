@@ -1,0 +1,17 @@
+[project]
+name = "toponymy-talks"
+version = "0.1.0"
+description = "Toponymy talks: SANAR2026, an agentic IGNITE talk and a TIMC colloquium, sharing one set of scenes"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "manim==0.21.0",
+    "manim-slides==5.7.0",
+    "matplotlib>=3.10.8,<4",
+    "pymixbox>=2.0.0",  # imported by the shared config.py at the repository root
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = []

@@ -1,0 +1,9 @@
+ColloquiumOpening
+ColloquiumLegible
+ColloquiumCyber
+ColloquiumArchitecture
+ColloquiumBeyond
+ColloquiumEvaluation
+ColloquiumThematicSearch
+ColloquiumAgentic
+ColloquiumFuture
